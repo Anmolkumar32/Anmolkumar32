@@ -4,7 +4,7 @@
 
 I'm a Software Developer at **Cybage**, working primarily on backend development, application functionality, API development, and integrations.
 
-My experience includes building backend solutions using Python, FastAPI, and Generative AI through hands-on projects.
+My professional backend experience includes Laravel, Python, REST APIs, Fast API, ReactJs and MySQL. I'm currently expanding into Python, and Generative AI through hands-on projects.
 
 ### 👨‍💻 About Me
 
